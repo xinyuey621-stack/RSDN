@@ -1,0 +1,228 @@
+{
+  "profile": "RSDN-712 core; Atha/Cele inputs; seven requested baselines; scalable variant",
+  "notes": [
+    "Original model/helper executable semantics are checked against existing No1 pins.",
+    "Historical pretrained tensors have no complete split or row-generation provenance.",
+    "Scalable code is a separate research variant, not exact 712 acceleration.",
+    "No experimental output or other dataset is included."
+  ],
+  "copied_sources": [
+    {
+      "file": "code/models/__init__.py",
+      "source": "revision_rsdn/models/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/models/DNE_KL_RL_speed_coo_pretrain712.py",
+      "source": "revision_rsdn/models/DNE_KL_RL_speed_coo_pretrain712.py",
+      "source_sha256": "ff246a2dc914b679940370862a5a71919819bf901943133e74ebf2aca080a691",
+      "packaged_sha256": "928a3139ce1f6953e32e724ba9bebe118f80a2aa0392309ecb23f4302f2cdaa1",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/models/le.py",
+      "source": "revision_rsdn/models/le.py",
+      "source_sha256": "f28599a5044fa6c1862daf74ff41826173f09b92a2ec5b9ba7343d28d87d3885",
+      "packaged_sha256": "ff6755dfb46d873700ae5f3b8bd8fae085b85f1568606c12b371f6bbd676d765",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/models/node2vec.py",
+      "source": "revision_rsdn/models/node2vec.py",
+      "source_sha256": "470fdaff11755dd76ca7b6cbc3daa3460b47aab4a4002b0d23d6b04855661481",
+      "packaged_sha256": "1967cb90cb38e6645e49fcd87e9dacc5da5aa6975825cb09bafa1870be214661",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/models/node2vec2.py",
+      "source": "revision_rsdn/models/node2vec2.py",
+      "source_sha256": "9552869e4151ccdf66addee72d87c15cfeba5458c1cfbdbe8f370e2e8ac8f54a",
+      "packaged_sha256": "7140792ff1f84e319bf5c4a955792666d339c65786a5bebf552d74d686d700d4",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/utils/__init__.py",
+      "source": "revision_rsdn/utils/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/utils/alias.py",
+      "source": "revision_rsdn/utils/alias.py",
+      "source_sha256": "892378dad1931c7e1b642a889b08e7ee7b668207cb2978a538c03b76b629c62b",
+      "packaged_sha256": "5a70ff465f4695d36f9cbb902c76e80cf4753d9ad71b136136a5fbe25424c6f4",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/utils/walker.py",
+      "source": "revision_rsdn/utils/walker.py",
+      "source_sha256": "c4897f595366dd6038deb07fd61630175f3782a8902e6c11504aec3b3f064c99",
+      "packaged_sha256": "db25f993eff971f32e74db4785e6047fdb58e142937a3a0ffd0acbcc0e3e08fd",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/utils/utils_graph.py",
+      "source": "revision_rsdn/utils/utils_graph.py",
+      "source_sha256": "2927e37a3b25c5a7955c5963f4047f5450ee65d03809deeef8629a5b9ee52581",
+      "packaged_sha256": "e77f6f23234e1b29b5e6b0e193e5d5b705926d119b7227ffd1308140fbe861fd",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/utils/edge_splitter.py",
+      "source": "revision_rsdn/utils/edge_splitter.py",
+      "source_sha256": "ac904a8074a1c2846071e9c64476ea1687e4ee8aae019d42bb075195cb4571e3",
+      "packaged_sha256": "a6722f77b2413c5faff67c5aef0f59c337809160364d3c55942d86cf1867b3b3",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/tasks/__init__.py",
+      "source": "revision_rsdn/tasks/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/tasks/link_prediction.py",
+      "source": "revision_rsdn/tasks/link_prediction.py",
+      "source_sha256": "12ff90128e9b03760b4064df16d2fd5ab611785d58c7673c2fa5ace58c314b34",
+      "packaged_sha256": "554b36bdf839ae3b086149c663e27cff994d9b248b42b00ac55df17031e0f485",
+      "transformation": "remove comments and standalone string blocks; preserve executable AST"
+    },
+    {
+      "file": "code/no1_contract.py",
+      "source": "revision_rsdn/no1_contract.py",
+      "source_sha256": "a936844c2fee75098560d84d8c2bf54bde4c5ab78b8d3c1ff4f3ee7c0b6e32d3",
+      "packaged_sha256": "99fa0b6f30201739338232a316d7a0e270c1d323a863a4074c80628035c5518d",
+      "transformation": "use bundled semantic pins without requiring a sibling checkout"
+    },
+    {
+      "file": "data/a_thaliana/edge_list.csv",
+      "source": "data/a_thaliana/edge_list.csv",
+      "source_sha256": "dd59bfb7923cb1987afb3f3452f0e3b233d666beee527b75e7d1ef113460242b",
+      "packaged_sha256": "dd59bfb7923cb1987afb3f3452f0e3b233d666beee527b75e7d1ef113460242b",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "pretrained/atha_gcn_layer0_embeddings.pt",
+      "source": "No1/code/retrain/atha_gcn_layer0_embeddings.pt",
+      "source_sha256": "0e8175c46ffbad1186d83eaf271efebda345565dba6cfbcd208dba0892aff356",
+      "packaged_sha256": "0e8175c46ffbad1186d83eaf271efebda345565dba6cfbcd208dba0892aff356",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "pretrained/atha_gcn_layer1_embeddings.pt",
+      "source": "No1/code/retrain/atha_gcn_layer1_embeddings.pt",
+      "source_sha256": "9f0f9f6b654e20c2be3a55b8b6193d2c9959949286309cdae903e82db9e7986b",
+      "packaged_sha256": "9f0f9f6b654e20c2be3a55b8b6193d2c9959949286309cdae903e82db9e7986b",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "data/c_elegans/edge_list.csv",
+      "source": "data/c_elegans/edge_list.csv",
+      "source_sha256": "2f4f7ac51d8773447e18a75910bb340124d6f1dc729b1e069fdb878a87aabf14",
+      "packaged_sha256": "2f4f7ac51d8773447e18a75910bb340124d6f1dc729b1e069fdb878a87aabf14",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "pretrained/c_elegans_gcn_layer0_embeddings.pt",
+      "source": "No1/code/retrain/c_elegans_gcn_layer0_embeddings.pt",
+      "source_sha256": "53499cbdcab2df9254a3665e9d3f03495f91e7bd64ff1f4ae3c89d1c34a6ddcb",
+      "packaged_sha256": "53499cbdcab2df9254a3665e9d3f03495f91e7bd64ff1f4ae3c89d1c34a6ddcb",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "pretrained/c_elegans_gcn_layer1_embeddings.pt",
+      "source": "No1/code/retrain/c_elegans_gcn_layer1_embeddings.pt",
+      "source_sha256": "e58522cd90170e4dad91d0614ea14fbb00261264b2d0705d3ebf2571f90fc1b1",
+      "packaged_sha256": "e58522cd90170e4dad91d0614ea14fbb00261264b2d0705d3ebf2571f90fc1b1",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "LICENSE",
+      "source": "LICENSE",
+      "source_sha256": "a2f17dc1ff568703161054535575c4ee813e6112f4706958efd446525c007197",
+      "packaged_sha256": "a2f17dc1ff568703161054535575c4ee813e6112f4706958efd446525c007197",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/__init__.py",
+      "source": "revision_rsdn/scalable_rsdn/__init__.py",
+      "source_sha256": "620574415fb44e2c6503fd0f361ca07844d8b78e57317260efde007ede015509",
+      "packaged_sha256": "620574415fb44e2c6503fd0f361ca07844d8b78e57317260efde007ede015509",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/data.py",
+      "source": "revision_rsdn/scalable_rsdn/data.py",
+      "source_sha256": "f49080e6e293d43b9297bd94eefa8b648eea522b0741aac32ce24fd8322bb4d8",
+      "packaged_sha256": "f49080e6e293d43b9297bd94eefa8b648eea522b0741aac32ce24fd8322bb4d8",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/dependencies.py",
+      "source": "revision_rsdn/scalable_rsdn/dependencies.py",
+      "source_sha256": "6df6d11ec9af23dbe74ed6bb18e8abe52646141c39289187017fd54bf81787fc",
+      "packaged_sha256": "6df6d11ec9af23dbe74ed6bb18e8abe52646141c39289187017fd54bf81787fc",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/downstream.py",
+      "source": "revision_rsdn/scalable_rsdn/downstream.py",
+      "source_sha256": "f3786de1903ff1bd769ffd701b1e410edc5fe097688095baa0a0fe91c83200a9",
+      "packaged_sha256": "f3786de1903ff1bd769ffd701b1e410edc5fe097688095baa0a0fe91c83200a9",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/engine.py",
+      "source": "revision_rsdn/scalable_rsdn/engine.py",
+      "source_sha256": "63003044bee60e2568026e8c967518d33702cdc44b7840363a2fb802d09e469b",
+      "packaged_sha256": "63003044bee60e2568026e8c967518d33702cdc44b7840363a2fb802d09e469b",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/locks.py",
+      "source": "revision_rsdn/scalable_rsdn/locks.py",
+      "source_sha256": "c6f3a2390f623df30c9f9fdb613529f1b354224b2a892f06d660d9027b0160eb",
+      "packaged_sha256": "c6f3a2390f623df30c9f9fdb613529f1b354224b2a892f06d660d9027b0160eb",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/metrics.py",
+      "source": "revision_rsdn/scalable_rsdn/metrics.py",
+      "source_sha256": "814e4cd4c7da112733999f737d25948823f893fec0395c097f0586f0433f279a",
+      "packaged_sha256": "814e4cd4c7da112733999f737d25948823f893fec0395c097f0586f0433f279a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/models.py",
+      "source": "revision_rsdn/scalable_rsdn/models.py",
+      "source_sha256": "b3628b73c177e462997f3d426542101be59ea7b6a7da3a3b74f76d12b2f0a197",
+      "packaged_sha256": "b3628b73c177e462997f3d426542101be59ea7b6a7da3a3b74f76d12b2f0a197",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/preprocess.py",
+      "source": "revision_rsdn/scalable_rsdn/preprocess.py",
+      "source_sha256": "6313fe996c07af56d2a6f7dc3c268180c412af61eead24a93c1fdfe2f41888c4",
+      "packaged_sha256": "6313fe996c07af56d2a6f7dc3c268180c412af61eead24a93c1fdfe2f41888c4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/run.py",
+      "source": "revision_rsdn/scalable_rsdn/run.py",
+      "source_sha256": "5d900a82e779c346341d3e7c756f71fb329ce38277fa9c1863e67434edbd667c",
+      "packaged_sha256": "5d900a82e779c346341d3e7c756f71fb329ce38277fa9c1863e67434edbd667c",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "file": "revision_rsdn/scalable_rsdn/test.py",
+      "source": "revision_rsdn/scalable_rsdn/test.py",
+      "source_sha256": "f9ba0118cb1a0da0db67fb3f18d0ebf9804cf4df87bd459b090a790674261307",
+      "packaged_sha256": "f9ba0118cb1a0da0db67fb3f18d0ebf9804cf4df87bd459b090a790674261307",
+      "transformation": "byte-for-byte copy"
+    }
+  ]
+}
